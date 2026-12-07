@@ -1,0 +1,7 @@
+build/
+.vs/
+*.user
+*.log
+snapshots/
+PbDelay2.vst3.zip
+build-test/
